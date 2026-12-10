@@ -4,7 +4,7 @@ Example:
 Input	Output
 1234	4321
 567	765
-120	21
+120	021
 
 Your learning objectives
 1. Understand the while loop.
@@ -18,16 +18,15 @@ public class Reverse_a_number{
         Scanner sc= new Scanner(System.in);
         System.out.println("Enter the number: ");
         int num= sc.nextInt();
+         int rev=0;
         while(num>0) {
             int rem= num%10;
-            System.out.print(rem);
+            rev=(rev*10)+rem;
             num=num/10;
-
-
-
-
-            
+          
         }
+        System.out.println(rev);
+       
 
     }
 }
